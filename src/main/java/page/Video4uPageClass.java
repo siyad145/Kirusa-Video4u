@@ -3,6 +3,11 @@ import com.microsoft.playwright.Page;
 import com.microsoft.playwright.options.AriaRole;
 import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertThat;
 
+import java.awt.Robot;
+import java.awt.Toolkit;
+import java.awt.datatransfer.StringSelection;
+import java.awt.event.KeyEvent;
+
 
 public class Video4uPageClass {
     public Page page;
@@ -98,6 +103,58 @@ public class Video4uPageClass {
         page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Send OTP")).click();
         Thread.sleep(30000);
         assertThat(page.locator("form")).containsText("OTP expired");
+    }
+    public void JoinAsTalent() throws Exception
+    {
+    	page.reload();
+    	page.waitForLoadState();
+        page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Join as talent")).click();
+        page.getByPlaceholder("Legal Name").click();
+        page.getByPlaceholder("Legal Name").fill("Hrithik");
+        page.getByPlaceholder("Display Name").click();
+        page.getByPlaceholder("Display Name").fill("HRK");
+        page.getByPlaceholder("Email").click();
+        page.getByPlaceholder("Email").fill("hrithhiikk@gmail.com");
+        page.locator("#country_id").click();
+        page.getByPlaceholder("Search countries...").fill("ind");
+        page.getByRole(AriaRole.OPTION, new Page.GetByRoleOptions().setName("India (91)")).click();
+        page.getByPlaceholder("Phone Number").click();
+        page.getByPlaceholder("Phone Number").fill("9080706053");
+        page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Next")).click();
+        page.getByPlaceholder("Enter Email OTP").click();
+        page.getByPlaceholder("Enter Email OTP").fill("123456");
+        page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Verify")).first().click();
+        page.getByPlaceholder("Enter Phone OTP").click();
+        page.getByPlaceholder("Enter Phone OTP").fill("123456");
+        page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Verify")).last().click();
+        page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Next")).click();
+        page.locator("label").filter(new Locator.FilterOptions().setHasText("Upload Photo")).getByRole(AriaRole.IMG).click();
+        Thread.sleep(2000);
+        Robot robot = new Robot();
+        robot.delay(1000);
+        String filePath = "C:\\Users\\Haippyfit\\Downloads\\Video4uJoinAsTalentCalogeryIssue";
+        StringSelection selection = new StringSelection(filePath);
+        Toolkit.getDefaultToolkit().getSystemClipboard().setContents(selection, null);
+
+        robot.keyPress(KeyEvent.VK_CONTROL);
+        robot.keyPress(KeyEvent.VK_V);
+        robot.keyRelease(KeyEvent.VK_V);
+        robot.keyRelease(KeyEvent.VK_CONTROL);
+
+        robot.delay(1000);
+
+        robot.keyPress(KeyEvent.VK_ENTER);
+        robot.keyRelease(KeyEvent.VK_ENTER);
+        page.waitForTimeout(5000);
+
+        page.getByPlaceholder("Lead Time (1-6 days)").click();
+        page.getByPlaceholder("Lead Time (1-6 days)").fill("4");
+        page.locator("#category_id").click();
+        page.getByRole(AriaRole.OPTION, new Page.GetByRoleOptions().setName("Actor")).click();
+        page.getByPlaceholder("Price").click();
+        page.getByPlaceholder("Price").fill("644");
+        page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Complete Profile")).click();
+        assertThat(page.locator("#root")).containsText("Thank you for joining as Talent! Your profile is submitted and awaiting approval.Go to Login");
     }
   }
 

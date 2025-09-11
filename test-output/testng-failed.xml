@@ -5,11 +5,9 @@
     <classes>
       <class name="test.Video4UTestclass">
         <methods>
-          <include name="verifCheckOTPExpired"/>
-          <include name="VerifyInvalidEmail"/>
-          <include name="teardown"/>
+          <include name="JoinAsTalent"/>
           <include name="Verifsetup"/>
-          <include name="verifLessPh"/>
+          <include name="teardown"/>
         </methods>
       </class> <!-- test.Video4UTestclass -->
     </classes>
