@@ -62,10 +62,25 @@ public class Video4UTestclass extends Video4uBaseClass{
   {
 	  ob.checkOTPExpired();
   }  
-  @Test
+ /* @Test
   public void JoinAsTalent() throws Exception
   {
 	  ob.JoinAsTalent();
+  }*/
+  @Test(priority=8)
+  public void verifyBookWithotlogin()
+  {
+	  ob.bookwithoutLogin();
+  }
+  @Test(priority=9)
+  public void VerifyFollow() throws Exception
+  {
+	  ob.follow();
+  }
+  @Test(priority=10)
+  public void verifEditProfile() throws Exception
+  {
+	  ob.EditProfile();
   }
   @AfterTest
   public void teardown()

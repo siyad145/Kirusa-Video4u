@@ -1,21 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-09-11T14:29:52 IST" name="Default suite" finished-at="2025-09-11T14:30:14 IST" duration-ms="21959">
+  <suite started-at="2025-09-17T16:24:39 IST" name="Default suite" finished-at="2025-09-17T16:26:29 IST" duration-ms="110084">
     <groups>
     </groups>
-    <test started-at="2025-09-11T14:29:52 IST" name="Default test" finished-at="2025-09-11T14:30:14 IST" duration-ms="21959">
+    <test started-at="2025-09-17T16:24:39 IST" name="Default test" finished-at="2025-09-17T16:26:29 IST" duration-ms="110084">
       <class name="test.Video4UTestclass">
-        <test-method is-config="true" signature="Verifsetup()[pri:0, instance:test.Video4UTestclass@6b2ea799]" started-at="2025-09-11T14:29:52 IST" name="Verifsetup" finished-at="2025-09-11T14:30:01 IST" duration-ms="9254" status="PASS">
+        <test-method is-config="true" signature="Verifsetup()[pri:0, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:24:39 IST" name="Verifsetup" finished-at="2025-09-17T16:25:02 IST" duration-ms="23645" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Verifsetup -->
-        <test-method signature="JoinAsTalent()[pri:0, instance:test.Video4UTestclass@6b2ea799]" started-at="2025-09-11T14:30:01 IST" name="JoinAsTalent" finished-at="2025-09-11T14:30:13 IST" duration-ms="12393" status="PASS">
+        <test-method signature="VerifyLoginwithPh()[pri:0, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:25:02 IST" name="VerifyLoginwithPh" finished-at="2025-09-17T16:25:04 IST" duration-ms="2182" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- JoinAsTalent -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Video4UTestclass@6b2ea799]" started-at="2025-09-11T14:30:13 IST" name="teardown" finished-at="2025-09-11T14:30:14 IST" duration-ms="247" status="PASS">
+        </test-method> <!-- VerifyLoginwithPh -->
+        <test-method signature="VerifySearchcountryLogin()[pri:1, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:25:04 IST" name="VerifySearchcountryLogin" finished-at="2025-09-17T16:25:09 IST" duration-ms="4400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifySearchcountryLogin -->
+        <test-method signature="VerifyInvalidEmail()[pri:2, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:25:09 IST" name="VerifyInvalidEmail" finished-at="2025-09-17T16:25:12 IST" duration-ms="3103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyInvalidEmail -->
+        <test-method signature="verifLessPh()[pri:3, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:25:12 IST" name="verifLessPh" finished-at="2025-09-17T16:25:12 IST" duration-ms="454" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifLessPh -->
+        <test-method signature="verifOTPsentMssg()[pri:4, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:25:12 IST" name="verifOTPsentMssg" finished-at="2025-09-17T16:25:13 IST" duration-ms="617" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifOTPsentMssg -->
+        <test-method signature="VerifInvalidOTP()[pri:5, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:25:13 IST" name="VerifInvalidOTP" finished-at="2025-09-17T16:25:14 IST" duration-ms="844" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifInvalidOTP -->
+        <test-method signature="VerifcheckResendOTP()[pri:6, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:25:14 IST" name="VerifcheckResendOTP" finished-at="2025-09-17T16:25:45 IST" duration-ms="31082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifcheckResendOTP -->
+        <test-method signature="verifCheckOTPExpired()[pri:7, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:25:45 IST" name="verifCheckOTPExpired" finished-at="2025-09-17T16:26:16 IST" duration-ms="31005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifCheckOTPExpired -->
+        <test-method signature="verifyBookWithotlogin()[pri:8, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:26:16 IST" name="verifyBookWithotlogin" finished-at="2025-09-17T16:26:21 IST" duration-ms="4689" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBookWithotlogin -->
+        <test-method signature="VerifyFollow()[pri:9, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:26:21 IST" name="VerifyFollow" finished-at="2025-09-17T16:26:28 IST" duration-ms="7305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyFollow -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Video4UTestclass@5b7a5baa]" started-at="2025-09-17T16:26:28 IST" name="teardown" finished-at="2025-09-17T16:26:29 IST" duration-ms="569" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->

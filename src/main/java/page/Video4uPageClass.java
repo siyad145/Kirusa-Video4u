@@ -156,5 +156,42 @@ public class Video4uPageClass {
         page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Complete Profile")).click();
         assertThat(page.locator("#root")).containsText("Thank you for joining as Talent! Your profile is submitted and awaiting approval.Go to Login");
     }
+    public void bookwithoutLogin()
+    {
+    	      page.waitForLoadState();
+    	      page.navigate("https://video4u.net/login");
+    	      page.getByText("How it Works").click();
+    	      page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Browse Celebrities")).first().click();
+    	      page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Actor Actor")).click();
+    	      page.getByRole(AriaRole.IMG, new Page.GetByRoleOptions().setName("sharuk")).click();
+    	      page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Book a personal video $")).click();
+    	      assertThat(page.getByRole(AriaRole.HEADING)).containsText("Login");
+    }
+    public void follow() throws Exception
+    {
+    	   page.getByPlaceholder("Phone Number").click();
+    	      page.getByPlaceholder("Phone Number").fill("9778350198");
+    	      page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Send OTP")).click();
+    	      page.getByPlaceholder("Enter OTP").fill("123456");
+    	      page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Verify OTP")).click();
+    	      page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Actor Actor")).click();
+    	      page.getByRole(AriaRole.IMG, new Page.GetByRoleOptions().setName("sharuk")).click();
+    	      page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Follow")).click();
+    	      Thread.sleep(3000);
+    	      assertThat(page.getByRole(AriaRole.MAIN)).containsText("Following");
+    }
+    public void EditProfile() throws Exception
+    {
+    	page.reload();
+    	page.waitForLoadState();
+    	page.locator("//*[@id=\"root\"]/div/header/div[1]/div[3]/div/div").click();
+    	Thread.sleep(2000);
+        page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("View Profile")).click();
+        page.getByLabel("Edit Profile").click();
+        page.getByPlaceholder("Display Name").click();
+        page.getByPlaceholder("Display Name").fill("siyad TEST");
+        page.locator("//*[@id=\"root\"]/div/main/main/div/div[2]/div/div[2]/button").click();
+        assertThat(page.locator("h2")).containsText("siyad TEST");
+    }
   }
 
