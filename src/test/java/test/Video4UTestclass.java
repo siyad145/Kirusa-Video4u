@@ -82,6 +82,11 @@ public class Video4UTestclass extends Video4uBaseClass{
   {
 	  ob.EditProfile();
   }
+  @Test(priority=11)
+  public void verifBookingWithLogin() throws Exception
+  {
+	  ob.BookingWithlogin();
+  }
   @AfterTest
   public void teardown()
   {

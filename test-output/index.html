@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Default_suite" class="navigator-link">
-              <span class="suite-name border-passed">Default suite</span>
+              <span class="suite-name border-failed">Default suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>C:\Users\Haippyfit\AppData\Local\Temp\testng-eclipse--1243273029\testng-customsuite.xml</span>
+                    <span>C:\Users\Haippyfit\AppData\Local\Temp\testng-eclipse--705315517\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,7 +92,31 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">10 methods,   10 passed</span>
+                    <span class="method-stats">12 methods, 3 failed,   9 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods failed suite-Default_suite"> (hide)</a> <!-- hide-methods failed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods failed suite-Default_suite"> (show)</a> <!-- show-methods failed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Default_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.Video4UTestclass" class="method navigator-link" hash-for-method="VerifyFollow">VerifyFollow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.Video4UTestclass" class="method navigator-link" hash-for-method="verifBookingWithLogin">verifBookingWithLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.Video4UTestclass" class="method navigator-link" hash-for-method="verifEditProfile">verifEditProfile</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Default_suite -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -109,11 +133,6 @@
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Default_suite" title="test.Video4UTestclass" class="method navigator-link" hash-for-method="VerifcheckResendOTP">VerifcheckResendOTP</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="test.Video4UTestclass" class="method navigator-link" hash-for-method="VerifyFollow">VerifyFollow</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -163,6 +182,259 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Default_suite" class="panel Default_suite">
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">test.Video4UTestclass</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="VerifyFollow">
+                  </a> <!-- VerifyFollow -->
+                  <span class="method-name">VerifyFollow</span>
+                  <div class="stack-trace">org.opentest4j.AssertionFailedError: Locator expected to contain text: Following
+Received: FAN FAVORITEsharukcelebrity0FollowersFollowPromotional Content🎥 Video07/07/2025Available for ⚡ On time deliveryBook a personal video $30.00Say happy birthdayFantasy footballGraduationSend a pep talkRoast someoneGet adviceAsk a questionPromote a businessWHAT TO EXPECTWrite a short set of instructionsGet your videoShare the magicMore about sharukJoined: 07/07/2025Recent reviewsYour Rating:★★★★★Submit ReviewNo reviews yet.
+
+Call log:
+Locator.expect with timeout 5000ms
+waiting for getByRole(AriaRole.MAIN)
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;FAN FAVORITEsharukcelebrity0FollowersFollowPromotional Content🎥 Video07/07/2025Available for ⚡ On time deliveryBook a personal video $30.00Say happy birthdayFantasy footballGraduationSend a pep talkRoast someoneGet adviceAsk a questionPromote a businessWHAT TO EXPECTWrite a short set of instructionsGet your videoShare the magicMore about sharukJoined: 07/07/2025Recent reviewsYour Rating:★★★★★Submit ReviewNo reviews yet.&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;FAN FAVORITEsharukcelebrity0FollowersFollowPromotional Content🎥 Video07/07/2025Available for ⚡ On time deliveryBook a personal video $30.00Say happy birthdayFantasy footballGraduationSend a pep talkRoast someoneGet adviceAsk a questionPromote a businessWHAT TO EXPECTWrite a short set of instructionsGet your videoShare the magicMore about sharukJoined: 07/07/2025Recent reviewsYour Rating:★★★★★Submit ReviewNo reviews yet.&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;FAN FAVORITEsharukcelebrity0FollowersFollowPromotional Content🎥 Video07/07/2025Available for ⚡ On time deliveryBook a personal video $30.00Say happy birthdayFantasy footballGraduationSend a pep talkRoast someoneGet adviceAsk a questionPromote a businessWHAT TO EXPECTWrite a short set of instructionsGet your videoShare the magicMore about sharukJoined: 07/07/2025Recent reviewsYour Rating:★★★★★Submit ReviewNo reviews yet.&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;FAN FAVORITEsharukcelebrity0FollowersFollowPromotional Content🎥 Video07/07/2025Available for ⚡ On time deliveryBook a personal video $30.00Say happy birthdayFantasy footballGraduationSend a pep talkRoast someoneGet adviceAsk a questionPromote a businessWHAT TO EXPECTWrite a short set of instructionsGet your videoShare the magicMore about sharukJoined: 07/07/2025Recent reviewsYour Rating:★★★★★Submit ReviewNo reviews yet.&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;FAN FAVORITEsharukcelebrity0FollowersFollowPromotional Content🎥 Video07/07/2025Available for ⚡ On time deliveryBook a personal video $30.00Say happy birthdayFantasy footballGraduationSend a pep talkRoast someoneGet adviceAsk a questionPromote a businessWHAT TO EXPECTWrite a short set of instructionsGet your videoShare the magicMore about sharukJoined: 07/07/2025Recent reviewsYour Rating:★★★★★Submit ReviewNo reviews yet.&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;FAN FAVORITEsharukcelebrity0FollowersFollowPromotional Content🎥 Video07/07/2025Available for ⚡ On time deliveryBook a personal video $30.00Say happy birthdayFantasy footballGraduationSend a pep talkRoast someoneGet adviceAsk a questionPromote a businessWHAT TO EXPECTWrite a short set of instructionsGet your videoShare the magicMore about sharukJoined: 07/07/2025Recent reviewsYour Rating:★★★★★Submit ReviewNo reviews yet.&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;FAN FAVORITEsharukcelebrity0FollowersFollowPromotional Content🎥 Video07/07/2025Available for ⚡ On time deliveryBook a personal video $30.00Say happy birthdayFantasy footballGraduationSend a pep talkRoast someoneGet adviceAsk a questionPromote a businessWHAT TO EXPECTWrite a short set of instructionsGet your videoShare the magicMore about sharukJoined: 07/07/2025Recent reviewsYour Rating:★★★★★Submit ReviewNo reviews yet.&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;FAN FAVORITEsharukcelebrity0FollowersFollowPromotional Content🎥 Video07/07/2025Available for ⚡ On time deliveryBook a personal video $30.00Say happy birthdayFantasy footballGraduationSend a pep talkRoast someoneGet adviceAsk a questionPromote a businessWHAT TO EXPECTWrite a short set of instructionsGet your videoShare the magicMore about sharukJoined: 07/07/2025Recent reviewsYour Rating:★★★★★Submit ReviewNo reviews yet.&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;FAN FAVORITEsharukcelebrity0FollowersFollowPromotional Content🎥 Video07/07/2025Available for ⚡ On time deliveryBook a personal video $30.00Say happy birthdayFantasy footballGraduationSend a pep talkRoast someoneGet adviceAsk a questionPromote a businessWHAT TO EXPECTWrite a short set of instructionsGet your videoShare the magicMore about sharukJoined: 07/07/2025Recent reviewsYour Rating:★★★★★Submit ReviewNo reviews yet.&quot;
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:74)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:42)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.containsText(LocatorAssertionsImpl.java:47)
+	at com.microsoft.playwright.assertions.LocatorAssertions.containsText(LocatorAssertions.java:839)
+	at page.Video4uPageClass.follow(Video4uPageClass.java:181)
+	at test.Video4UTestclass.VerifyFollow(Video4UTestclass.java:78)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifBookingWithLogin">
+                  </a> <!-- verifBookingWithLogin -->
+                  <span class="method-name">verifBookingWithLogin</span>
+                  <div class="stack-trace">org.opentest4j.AssertionFailedError: Locator expected to contain text: Thank you for your booking.Reference Code: 3cbe4020-85f0-4818-a2a3-3e42ea17d480
+Received: Payment Successful!Thank you for your booking.Reference Code: 37948e52-60ea-4b39-a7c3-777d724dcd3bGo to Home
+
+Received: Payment Successful!Thank you for your booking.Reference Code: fe386899-4596-4a7b-9b8c-23c941960b64Go to Home
+
+Call log:
+Locator.expect with timeout 5000ms
+waiting for getByRole(AriaRole.MAIN)
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;Pay with cardOrEmailPayment methodCard informationCardholder nameCountry or regionAfghanistanÅland IslandsAlbaniaAlgeriaAndorraAngolaAnguillaAntarcticaAntigua &amp; BarbudaArgentinaArmeniaArubaAscension IslandAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBermudaBhutanBoliviaBosnia &amp; HerzegovinaBotswanaBouvet IslandBrazilBritish Indian Ocean TerritoryBritish Virgin IslandsBruneiBulgariaBurkina FasoBurundiCambodiaCameroonCanadaCape VerdeCaribbean NetherlandsCayman IslandsCentral African RepublicChadChileChinaColombiaComorosCongo - BrazzavilleCongo - KinshasaCook IslandsCosta RicaCôte d’IvoireCroatiaCuraçaoCyprusCzechiaDenmarkDjiboutiDominicaDominican RepublicEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEswatiniEthiopiaFalkland IslandsFaroe IslandsFijiFinlandFranceFrench GuianaFrench PolynesiaFrench Southern TerritoriesGabonGambiaGeorgiaGermanyGhanaGibraltarGreeceGreenlandGrenadaGuadeloupeGuamGuatemalaGuernseyGuineaGuinea-BissauGuyanaHaitiHondurasHong Kong SAR ChinaHungaryIcelandIndiaIndonesiaIraqIrelandIsle of ManIsraelItalyJamaicaJapanJerseyJordanKazakhstanKenyaKiribatiKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacao SAR ChinaMadagascarMalawiMalaysiaMaldivesMaliMaltaMartiniqueMauritaniaMauritiusMayotteMexicoMoldovaMonacoMongoliaMontenegroMontserratMoroccoMozambiqueMyanmar (Burma)NamibiaNauruNepalNetherlandsNew CaledoniaNew ZealandNicaraguaNigerNigeriaNiueNorth MacedoniaNorwayOmanPakistanPalestinian TerritoriesPanamaPapua New GuineaParaguayPeruPhilippinesPitcairn IslandsPolandPortugalPuerto RicoQatarRéunionRomaniaRussiaRwandaSamoaSan MarinoSão Tomé &amp; PríncipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSint MaartenSlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth Georgia &amp; South Sandwich IslandsSouth KoreaSouth SudanSpainSri LankaSt BarthélemySt HelenaSt Kitts &amp; NevisSt LuciaSt MartinSt Pierre &amp; MiquelonSt Vincent &amp; GrenadinesSudanSurinameSvalbard &amp; Jan MayenSwedenSwitzerlandTaiwanTajikistanTanzaniaThailandTimor-LesteTogoTokelauTongaTrinidad &amp; TobagoTristan da CunhaTunisiaTurkeyTurkmenistanTurks &amp; Caicos IslandsTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamWallis &amp; FutunaWestern SaharaYemenZambiaZimbabweSave my information for faster checkoutPay securely on this site and everywhere Link is accepted.Processing...&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;Pay with cardOrEmailPayment methodCard informationCardholder nameCountry or regionAfghanistanÅland IslandsAlbaniaAlgeriaAndorraAngolaAnguillaAntarcticaAntigua &amp; BarbudaArgentinaArmeniaArubaAscension IslandAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBermudaBhutanBoliviaBosnia &amp; HerzegovinaBotswanaBouvet IslandBrazilBritish Indian Ocean TerritoryBritish Virgin IslandsBruneiBulgariaBurkina FasoBurundiCambodiaCameroonCanadaCape VerdeCaribbean NetherlandsCayman IslandsCentral African RepublicChadChileChinaColombiaComorosCongo - BrazzavilleCongo - KinshasaCook IslandsCosta RicaCôte d’IvoireCroatiaCuraçaoCyprusCzechiaDenmarkDjiboutiDominicaDominican RepublicEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEswatiniEthiopiaFalkland IslandsFaroe IslandsFijiFinlandFranceFrench GuianaFrench PolynesiaFrench Southern TerritoriesGabonGambiaGeorgiaGermanyGhanaGibraltarGreeceGreenlandGrenadaGuadeloupeGuamGuatemalaGuernseyGuineaGuinea-BissauGuyanaHaitiHondurasHong Kong SAR ChinaHungaryIcelandIndiaIndonesiaIraqIrelandIsle of ManIsraelItalyJamaicaJapanJerseyJordanKazakhstanKenyaKiribatiKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacao SAR ChinaMadagascarMalawiMalaysiaMaldivesMaliMaltaMartiniqueMauritaniaMauritiusMayotteMexicoMoldovaMonacoMongoliaMontenegroMontserratMoroccoMozambiqueMyanmar (Burma)NamibiaNauruNepalNetherlandsNew CaledoniaNew ZealandNicaraguaNigerNigeriaNiueNorth MacedoniaNorwayOmanPakistanPalestinian TerritoriesPanamaPapua New GuineaParaguayPeruPhilippinesPitcairn IslandsPolandPortugalPuerto RicoQatarRéunionRomaniaRussiaRwandaSamoaSan MarinoSão Tomé &amp; PríncipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSint MaartenSlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth Georgia &amp; South Sandwich IslandsSouth KoreaSouth SudanSpainSri LankaSt BarthélemySt HelenaSt Kitts &amp; NevisSt LuciaSt MartinSt Pierre &amp; MiquelonSt Vincent &amp; GrenadinesSudanSurinameSvalbard &amp; Jan MayenSwedenSwitzerlandTaiwanTajikistanTanzaniaThailandTimor-LesteTogoTokelauTongaTrinidad &amp; TobagoTristan da CunhaTunisiaTurkeyTurkmenistanTurks &amp; Caicos IslandsTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamWallis &amp; FutunaWestern SaharaYemenZambiaZimbabweSave my information for faster checkoutPay securely on this site and everywhere Link is accepted.Processing...&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;Pay with cardOrEmailPayment methodCard informationCardholder nameCountry or regionAfghanistanÅland IslandsAlbaniaAlgeriaAndorraAngolaAnguillaAntarcticaAntigua &amp; BarbudaArgentinaArmeniaArubaAscension IslandAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBermudaBhutanBoliviaBosnia &amp; HerzegovinaBotswanaBouvet IslandBrazilBritish Indian Ocean TerritoryBritish Virgin IslandsBruneiBulgariaBurkina FasoBurundiCambodiaCameroonCanadaCape VerdeCaribbean NetherlandsCayman IslandsCentral African RepublicChadChileChinaColombiaComorosCongo - BrazzavilleCongo - KinshasaCook IslandsCosta RicaCôte d’IvoireCroatiaCuraçaoCyprusCzechiaDenmarkDjiboutiDominicaDominican RepublicEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEswatiniEthiopiaFalkland IslandsFaroe IslandsFijiFinlandFranceFrench GuianaFrench PolynesiaFrench Southern TerritoriesGabonGambiaGeorgiaGermanyGhanaGibraltarGreeceGreenlandGrenadaGuadeloupeGuamGuatemalaGuernseyGuineaGuinea-BissauGuyanaHaitiHondurasHong Kong SAR ChinaHungaryIcelandIndiaIndonesiaIraqIrelandIsle of ManIsraelItalyJamaicaJapanJerseyJordanKazakhstanKenyaKiribatiKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacao SAR ChinaMadagascarMalawiMalaysiaMaldivesMaliMaltaMartiniqueMauritaniaMauritiusMayotteMexicoMoldovaMonacoMongoliaMontenegroMontserratMoroccoMozambiqueMyanmar (Burma)NamibiaNauruNepalNetherlandsNew CaledoniaNew ZealandNicaraguaNigerNigeriaNiueNorth MacedoniaNorwayOmanPakistanPalestinian TerritoriesPanamaPapua New GuineaParaguayPeruPhilippinesPitcairn IslandsPolandPortugalPuerto RicoQatarRéunionRomaniaRussiaRwandaSamoaSan MarinoSão Tomé &amp; PríncipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSint MaartenSlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth Georgia &amp; South Sandwich IslandsSouth KoreaSouth SudanSpainSri LankaSt BarthélemySt HelenaSt Kitts &amp; NevisSt LuciaSt MartinSt Pierre &amp; MiquelonSt Vincent &amp; GrenadinesSudanSurinameSvalbard &amp; Jan MayenSwedenSwitzerlandTaiwanTajikistanTanzaniaThailandTimor-LesteTogoTokelauTongaTrinidad &amp; TobagoTristan da CunhaTunisiaTurkeyTurkmenistanTurks &amp; Caicos IslandsTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamWallis &amp; FutunaWestern SaharaYemenZambiaZimbabweSave my information for faster checkoutPay securely on this site and everywhere Link is accepted.Processing...&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;Pay with cardOrEmailPayment methodCard informationCardholder nameCountry or regionAfghanistanÅland IslandsAlbaniaAlgeriaAndorraAngolaAnguillaAntarcticaAntigua &amp; BarbudaArgentinaArmeniaArubaAscension IslandAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBermudaBhutanBoliviaBosnia &amp; HerzegovinaBotswanaBouvet IslandBrazilBritish Indian Ocean TerritoryBritish Virgin IslandsBruneiBulgariaBurkina FasoBurundiCambodiaCameroonCanadaCape VerdeCaribbean NetherlandsCayman IslandsCentral African RepublicChadChileChinaColombiaComorosCongo - BrazzavilleCongo - KinshasaCook IslandsCosta RicaCôte d’IvoireCroatiaCuraçaoCyprusCzechiaDenmarkDjiboutiDominicaDominican RepublicEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEswatiniEthiopiaFalkland IslandsFaroe IslandsFijiFinlandFranceFrench GuianaFrench PolynesiaFrench Southern TerritoriesGabonGambiaGeorgiaGermanyGhanaGibraltarGreeceGreenlandGrenadaGuadeloupeGuamGuatemalaGuernseyGuineaGuinea-BissauGuyanaHaitiHondurasHong Kong SAR ChinaHungaryIcelandIndiaIndonesiaIraqIrelandIsle of ManIsraelItalyJamaicaJapanJerseyJordanKazakhstanKenyaKiribatiKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacao SAR ChinaMadagascarMalawiMalaysiaMaldivesMaliMaltaMartiniqueMauritaniaMauritiusMayotteMexicoMoldovaMonacoMongoliaMontenegroMontserratMoroccoMozambiqueMyanmar (Burma)NamibiaNauruNepalNetherlandsNew CaledoniaNew ZealandNicaraguaNigerNigeriaNiueNorth MacedoniaNorwayOmanPakistanPalestinian TerritoriesPanamaPapua New GuineaParaguayPeruPhilippinesPitcairn IslandsPolandPortugalPuerto RicoQatarRéunionRomaniaRussiaRwandaSamoaSan MarinoSão Tomé &amp; PríncipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSint MaartenSlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth Georgia &amp; South Sandwich IslandsSouth KoreaSouth SudanSpainSri LankaSt BarthélemySt HelenaSt Kitts &amp; NevisSt LuciaSt MartinSt Pierre &amp; MiquelonSt Vincent &amp; GrenadinesSudanSurinameSvalbard &amp; Jan MayenSwedenSwitzerlandTaiwanTajikistanTanzaniaThailandTimor-LesteTogoTokelauTongaTrinidad &amp; TobagoTristan da CunhaTunisiaTurkeyTurkmenistanTurks &amp; Caicos IslandsTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamWallis &amp; FutunaWestern SaharaYemenZambiaZimbabweSave my information for faster checkoutPay securely on this site and everywhere Link is accepted.Processing...&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;Pay with cardOrEmailPayment methodCard informationCardholder nameCountry or regionAfghanistanÅland IslandsAlbaniaAlgeriaAndorraAngolaAnguillaAntarcticaAntigua &amp; BarbudaArgentinaArmeniaArubaAscension IslandAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBermudaBhutanBoliviaBosnia &amp; HerzegovinaBotswanaBouvet IslandBrazilBritish Indian Ocean TerritoryBritish Virgin IslandsBruneiBulgariaBurkina FasoBurundiCambodiaCameroonCanadaCape VerdeCaribbean NetherlandsCayman IslandsCentral African RepublicChadChileChinaColombiaComorosCongo - BrazzavilleCongo - KinshasaCook IslandsCosta RicaCôte d’IvoireCroatiaCuraçaoCyprusCzechiaDenmarkDjiboutiDominicaDominican RepublicEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEswatiniEthiopiaFalkland IslandsFaroe IslandsFijiFinlandFranceFrench GuianaFrench PolynesiaFrench Southern TerritoriesGabonGambiaGeorgiaGermanyGhanaGibraltarGreeceGreenlandGrenadaGuadeloupeGuamGuatemalaGuernseyGuineaGuinea-BissauGuyanaHaitiHondurasHong Kong SAR ChinaHungaryIcelandIndiaIndonesiaIraqIrelandIsle of ManIsraelItalyJamaicaJapanJerseyJordanKazakhstanKenyaKiribatiKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacao SAR ChinaMadagascarMalawiMalaysiaMaldivesMaliMaltaMartiniqueMauritaniaMauritiusMayotteMexicoMoldovaMonacoMongoliaMontenegroMontserratMoroccoMozambiqueMyanmar (Burma)NamibiaNauruNepalNetherlandsNew CaledoniaNew ZealandNicaraguaNigerNigeriaNiueNorth MacedoniaNorwayOmanPakistanPalestinian TerritoriesPanamaPapua New GuineaParaguayPeruPhilippinesPitcairn IslandsPolandPortugalPuerto RicoQatarRéunionRomaniaRussiaRwandaSamoaSan MarinoSão Tomé &amp; PríncipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSint MaartenSlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth Georgia &amp; South Sandwich IslandsSouth KoreaSouth SudanSpainSri LankaSt BarthélemySt HelenaSt Kitts &amp; NevisSt LuciaSt MartinSt Pierre &amp; MiquelonSt Vincent &amp; GrenadinesSudanSurinameSvalbard &amp; Jan MayenSwedenSwitzerlandTaiwanTajikistanTanzaniaThailandTimor-LesteTogoTokelauTongaTrinidad &amp; TobagoTristan da CunhaTunisiaTurkeyTurkmenistanTurks &amp; Caicos IslandsTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamWallis &amp; FutunaWestern SaharaYemenZambiaZimbabweSave my information for faster checkoutPay securely on this site and everywhere Link is accepted.Processing...&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;Pay with cardOrEmailPayment methodCard informationCardholder nameCountry or regionAfghanistanÅland IslandsAlbaniaAlgeriaAndorraAngolaAnguillaAntarcticaAntigua &amp; BarbudaArgentinaArmeniaArubaAscension IslandAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBermudaBhutanBoliviaBosnia &amp; HerzegovinaBotswanaBouvet IslandBrazilBritish Indian Ocean TerritoryBritish Virgin IslandsBruneiBulgariaBurkina FasoBurundiCambodiaCameroonCanadaCape VerdeCaribbean NetherlandsCayman IslandsCentral African RepublicChadChileChinaColombiaComorosCongo - BrazzavilleCongo - KinshasaCook IslandsCosta RicaCôte d’IvoireCroatiaCuraçaoCyprusCzechiaDenmarkDjiboutiDominicaDominican RepublicEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEswatiniEthiopiaFalkland IslandsFaroe IslandsFijiFinlandFranceFrench GuianaFrench PolynesiaFrench Southern TerritoriesGabonGambiaGeorgiaGermanyGhanaGibraltarGreeceGreenlandGrenadaGuadeloupeGuamGuatemalaGuernseyGuineaGuinea-BissauGuyanaHaitiHondurasHong Kong SAR ChinaHungaryIcelandIndiaIndonesiaIraqIrelandIsle of ManIsraelItalyJamaicaJapanJerseyJordanKazakhstanKenyaKiribatiKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacao SAR ChinaMadagascarMalawiMalaysiaMaldivesMaliMaltaMartiniqueMauritaniaMauritiusMayotteMexicoMoldovaMonacoMongoliaMontenegroMontserratMoroccoMozambiqueMyanmar (Burma)NamibiaNauruNepalNetherlandsNew CaledoniaNew ZealandNicaraguaNigerNigeriaNiueNorth MacedoniaNorwayOmanPakistanPalestinian TerritoriesPanamaPapua New GuineaParaguayPeruPhilippinesPitcairn IslandsPolandPortugalPuerto RicoQatarRéunionRomaniaRussiaRwandaSamoaSan MarinoSão Tomé &amp; PríncipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSint MaartenSlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth Georgia &amp; South Sandwich IslandsSouth KoreaSouth SudanSpainSri LankaSt BarthélemySt HelenaSt Kitts &amp; NevisSt LuciaSt MartinSt Pierre &amp; MiquelonSt Vincent &amp; GrenadinesSudanSurinameSvalbard &amp; Jan MayenSwedenSwitzerlandTaiwanTajikistanTanzaniaThailandTimor-LesteTogoTokelauTongaTrinidad &amp; TobagoTristan da CunhaTunisiaTurkeyTurkmenistanTurks &amp; Caicos IslandsTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamWallis &amp; FutunaWestern SaharaYemenZambiaZimbabweSave my information for faster checkoutPay securely on this site and everywhere Link is accepted.Processing...&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;Pay with cardOrEmailPayment methodCard informationCardholder nameCountry or regionAfghanistanÅland IslandsAlbaniaAlgeriaAndorraAngolaAnguillaAntarcticaAntigua &amp; BarbudaArgentinaArmeniaArubaAscension IslandAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBermudaBhutanBoliviaBosnia &amp; HerzegovinaBotswanaBouvet IslandBrazilBritish Indian Ocean TerritoryBritish Virgin IslandsBruneiBulgariaBurkina FasoBurundiCambodiaCameroonCanadaCape VerdeCaribbean NetherlandsCayman IslandsCentral African RepublicChadChileChinaColombiaComorosCongo - BrazzavilleCongo - KinshasaCook IslandsCosta RicaCôte d’IvoireCroatiaCuraçaoCyprusCzechiaDenmarkDjiboutiDominicaDominican RepublicEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEswatiniEthiopiaFalkland IslandsFaroe IslandsFijiFinlandFranceFrench GuianaFrench PolynesiaFrench Southern TerritoriesGabonGambiaGeorgiaGermanyGhanaGibraltarGreeceGreenlandGrenadaGuadeloupeGuamGuatemalaGuernseyGuineaGuinea-BissauGuyanaHaitiHondurasHong Kong SAR ChinaHungaryIcelandIndiaIndonesiaIraqIrelandIsle of ManIsraelItalyJamaicaJapanJerseyJordanKazakhstanKenyaKiribatiKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacao SAR ChinaMadagascarMalawiMalaysiaMaldivesMaliMaltaMartiniqueMauritaniaMauritiusMayotteMexicoMoldovaMonacoMongoliaMontenegroMontserratMoroccoMozambiqueMyanmar (Burma)NamibiaNauruNepalNetherlandsNew CaledoniaNew ZealandNicaraguaNigerNigeriaNiueNorth MacedoniaNorwayOmanPakistanPalestinian TerritoriesPanamaPapua New GuineaParaguayPeruPhilippinesPitcairn IslandsPolandPortugalPuerto RicoQatarRéunionRomaniaRussiaRwandaSamoaSan MarinoSão Tomé &amp; PríncipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSint MaartenSlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth Georgia &amp; South Sandwich IslandsSouth KoreaSouth SudanSpainSri LankaSt BarthélemySt HelenaSt Kitts &amp; NevisSt LuciaSt MartinSt Pierre &amp; MiquelonSt Vincent &amp; GrenadinesSudanSurinameSvalbard &amp; Jan MayenSwedenSwitzerlandTaiwanTajikistanTanzaniaThailandTimor-LesteTogoTokelauTongaTrinidad &amp; TobagoTristan da CunhaTunisiaTurkeyTurkmenistanTurks &amp; Caicos IslandsTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamWallis &amp; FutunaWestern SaharaYemenZambiaZimbabweSave my information for faster checkoutPay securely on this site and everywhere Link is accepted.PayProcessing...&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;Payment Successful!Thank you for your booking.Reference Code: fe386899-4596-4a7b-9b8c-23c941960b64Go to Home&quot;
+  locator resolved to &lt;main&gt;…&lt;/main&gt;
+  unexpected value &quot;Payment Successful!Thank you for your booking.Reference Code: fe386899-4596-4a7b-9b8c-23c941960b64Go to Home&quot;
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:74)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:42)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.containsText(LocatorAssertionsImpl.java:47)
+	at com.microsoft.playwright.assertions.LocatorAssertions.containsText(LocatorAssertions.java:839)
+	at page.Video4uPageClass.BookingWithlogin(Video4uPageClass.java:233)
+	at test.Video4UTestclass.verifBookingWithLogin(Video4UTestclass.java:88)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifEditProfile">
+                  </a> <!-- verifEditProfile -->
+                  <span class="method-name">verifEditProfile</span>
+                  <div class="stack-trace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Error: strict mode violation: locator(&quot;h2&quot;) resolved to 2 elements:
+    1) &lt;h2 class=&quot;text-2xl sm:text-3xl font-bold v4u-gradient-heading&quot;&gt;siyad TEST&lt;/h2&gt; aka getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(&quot;siyad TEST&quot;))
+    2) &lt;h2 class=&quot;text-2xl font-bold mb-6 v4u-gradient-heading px-1&quot;&gt;Edit Profile&lt;/h2&gt; aka getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(&quot;Edit Profile&quot;))
+
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: locator(&quot;h2&quot;) resolved to 2 elements:
+    1) &lt;h2 class=&quot;text-2xl sm:text-3xl font-bold v4u-gradient-heading&quot;&gt;siyad TEST&lt;/h2&gt; aka getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(&quot;siyad TEST&quot;))
+    2) &lt;h2 class=&quot;text-2xl font-bold mb-6 v4u-gradient-heading px-1&quot;&gt;Edit Profile&lt;/h2&gt; aka getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(&quot;Edit Profile&quot;))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\chromium\crExecutionContext.js:92:33)
+    at async LongStandingScope._race (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\utils\manualPromise.js:96:14)
+    at async evaluateExpression (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\javascript.js:242:12)
+    at async C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\frames.js:1277:13
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\frames.js:923:24)
+    at async C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\frames.js:1254:14
+    at async ProgressController.run (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\progress.js:82:22)
+    at async Frame._expectImpl (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\frames.js:1233:27)
+    at async Frame.expect (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\frames.js:1217:20)
+    at async FrameDispatcher.expect (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\dispatchers\frameDispatcher.js:278:20)
+}
+Call log:
+- Locator.expect with timeout 5000ms
+- waiting for locator(&quot;h2&quot;)
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:56)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:120)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:106)
+	at com.microsoft.playwright.impl.LocatorImpl.expectImpl(LocatorImpl.java:659)
+	at com.microsoft.playwright.impl.LocatorImpl.lambda$expect$8(LocatorImpl.java:642)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:89)
+	at com.microsoft.playwright.impl.LocatorImpl.expect(LocatorImpl.java:642)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:61)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:51)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:42)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.containsText(LocatorAssertionsImpl.java:47)
+	at com.microsoft.playwright.assertions.LocatorAssertions.containsText(LocatorAssertions.java:839)
+	at page.Video4uPageClass.EditProfile(Video4uPageClass.java:192)
+	at test.Video4UTestclass.verifEditProfile(Video4UTestclass.java:83)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Error: strict mode violation: locator(&quot;h2&quot;) resolved to 2 elements:
+    1) &lt;h2 class=&quot;text-2xl sm:text-3xl font-bold v4u-gradient-heading&quot;&gt;siyad TEST&lt;/h2&gt; aka getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(&quot;siyad TEST&quot;))
+    2) &lt;h2 class=&quot;text-2xl font-bold mb-6 v4u-gradient-heading px-1&quot;&gt;Edit Profile&lt;/h2&gt; aka getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(&quot;Edit Profile&quot;))
+
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: locator(&quot;h2&quot;) resolved to 2 elements:
+    1) &lt;h2 class=&quot;text-2xl sm:text-3xl font-bold v4u-gradient-heading&quot;&gt;siyad TEST&lt;/h2&gt; aka getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(&quot;siyad TEST&quot;))
+    2) &lt;h2 class=&quot;text-2xl font-bold mb-6 v4u-gradient-heading px-1&quot;&gt;Edit Profile&lt;/h2&gt; aka getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName(&quot;Edit Profile&quot;))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\chromium\crExecutionContext.js:92:33)
+    at async LongStandingScope._race (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\utils\manualPromise.js:96:14)
+    at async evaluateExpression (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\javascript.js:242:12)
+    at async C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\frames.js:1277:13
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\frames.js:923:24)
+    at async C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\frames.js:1254:14
+    at async ProgressController.run (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\progress.js:82:22)
+    at async Frame._expectImpl (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\frames.js:1233:27)
+    at async Frame.expect (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\frames.js:1217:20)
+    at async FrameDispatcher.expect (C:\Users\HAIPPY~1\AppData\Local\Temp\playwright-java-5012549630609222152\package\lib\server\dispatchers\frameDispatcher.js:278:20)
+}
+Call log:
+- Locator.expect with timeout 5000ms
+- waiting for locator(&quot;h2&quot;)
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:259)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:118)
+	... 42 more
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
           <div class="suite-Default_suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -181,13 +453,6 @@
                   <a name="VerifcheckResendOTP">
                   </a> <!-- VerifcheckResendOTP -->
                   <span class="method-name">VerifcheckResendOTP</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="VerifyFollow">
-                  </a> <!-- VerifyFollow -->
-                  <span class="method-name">VerifyFollow</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
@@ -244,7 +509,7 @@
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\Haippyfit\AppData\Local\Temp\testng-eclipse--1243273029\testng-customsuite.xml</span>
+            <span class="header-content">C:\Users\Haippyfit\AppData\Local\Temp\testng-eclipse--705315517\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -293,47 +558,55 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(10);
+data.addRows(12);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'VerifcheckResendOTP')
 data.setCell(0, 2, 'test.Video4UTestclass')
-data.setCell(0, 3, 31082);
+data.setCell(0, 3, 30723);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'verifCheckOTPExpired')
 data.setCell(1, 2, 'test.Video4UTestclass')
-data.setCell(1, 3, 31005);
+data.setCell(1, 3, 30687);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'VerifyFollow')
+data.setCell(2, 1, 'verifBookingWithLogin')
 data.setCell(2, 2, 'test.Video4UTestclass')
-data.setCell(2, 3, 7305);
+data.setCell(2, 3, 17075);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'verifyBookWithotlogin')
+data.setCell(3, 1, 'VerifyFollow')
 data.setCell(3, 2, 'test.Video4UTestclass')
-data.setCell(3, 3, 4689);
+data.setCell(3, 3, 11836);
 data.setCell(4, 0, 4)
-data.setCell(4, 1, 'VerifySearchcountryLogin')
+data.setCell(4, 1, 'verifyBookWithotlogin')
 data.setCell(4, 2, 'test.Video4UTestclass')
-data.setCell(4, 3, 4400);
+data.setCell(4, 3, 3350);
 data.setCell(5, 0, 5)
-data.setCell(5, 1, 'VerifyInvalidEmail')
+data.setCell(5, 1, 'VerifySearchcountryLogin')
 data.setCell(5, 2, 'test.Video4UTestclass')
-data.setCell(5, 3, 3103);
+data.setCell(5, 3, 3146);
 data.setCell(6, 0, 6)
-data.setCell(6, 1, 'VerifyLoginwithPh')
+data.setCell(6, 1, 'verifEditProfile')
 data.setCell(6, 2, 'test.Video4UTestclass')
-data.setCell(6, 3, 2182);
+data.setCell(6, 3, 2704);
 data.setCell(7, 0, 7)
-data.setCell(7, 1, 'VerifInvalidOTP')
+data.setCell(7, 1, 'VerifyInvalidEmail')
 data.setCell(7, 2, 'test.Video4UTestclass')
-data.setCell(7, 3, 844);
+data.setCell(7, 3, 2450);
 data.setCell(8, 0, 8)
-data.setCell(8, 1, 'verifOTPsentMssg')
+data.setCell(8, 1, 'VerifyLoginwithPh')
 data.setCell(8, 2, 'test.Video4UTestclass')
-data.setCell(8, 3, 617);
+data.setCell(8, 3, 1305);
 data.setCell(9, 0, 9)
-data.setCell(9, 1, 'verifLessPh')
+data.setCell(9, 1, 'VerifInvalidOTP')
 data.setCell(9, 2, 'test.Video4UTestclass')
-data.setCell(9, 3, 454);
+data.setCell(9, 3, 602);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifOTPsentMssg')
+data.setCell(10, 2, 'test.Video4UTestclass')
+data.setCell(10, 3, 458);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'verifLessPh')
+data.setCell(11, 2, 'test.Video4UTestclass')
+data.setCell(11, 3, 300);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
@@ -371,47 +644,61 @@ return data;
               </div> <!-- configuration-test before -->
               <div class="test-method">
                 <span class="method-name">VerifyLoginwithPh</span>
-                <span class="method-start">23712 ms</span>
+                <span class="method-start">8931 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">VerifySearchcountryLogin</span>
-                <span class="method-start">25920 ms</span>
+                <span class="method-start">10251 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">VerifyInvalidEmail</span>
-                <span class="method-start">30330 ms</span>
+                <span class="method-start">13402 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifLessPh</span>
-                <span class="method-start">33442 ms</span>
+                <span class="method-start">15854 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifOTPsentMssg</span>
-                <span class="method-start">33899 ms</span>
+                <span class="method-start">16156 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">VerifInvalidOTP</span>
-                <span class="method-start">34524 ms</span>
+                <span class="method-start">16616 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">VerifcheckResendOTP</span>
-                <span class="method-start">35376 ms</span>
+                <span class="method-start">17220 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifCheckOTPExpired</span>
-                <span class="method-start">66468 ms</span>
+                <span class="method-start">47946 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyBookWithotlogin</span>
-                <span class="method-start">97480 ms</span>
+                <span class="method-start">78635 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
+                <img src="failed.png">
+                </img>
                 <span class="method-name">VerifyFollow</span>
-                <span class="method-start">102179 ms</span>
+                <span class="method-start">81987 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifEditProfile</span>
+                <span class="method-start">93831 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifBookingWithLogin</span>
+                <span class="method-start">96539 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-test after">
                 <span class="method-name">teardown</span>
-                <span class="method-start">109493 ms</span>
+                <span class="method-start">113627 ms</span>
               </div> <!-- configuration-test after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
