@@ -62,31 +62,31 @@ public class Video4UTestclass extends Video4uBaseClass{
   {
 	  ob.checkOTPExpired();
   }  
- /* @Test
+  @Test(priority=8)
   public void JoinAsTalent() throws Exception
   {
 	  ob.JoinAsTalent();
-  }*/
-  @Test(priority=8)
+  }
+  @Test(priority=9)
   public void verifyBookWithotlogin()
   {
 	  ob.bookwithoutLogin();
   }
-  @Test(priority=9)
+  @Test(priority=10)
   public void VerifyFollow() throws Exception
   {
 	  ob.follow();
   }
-  @Test(priority=10)
+  @Test(priority=11)
   public void verifEditProfile() throws Exception
   {
 	  ob.EditProfile();
-  }
-  @Test(priority=11)
+  }  
+  @Test(priority=12)
   public void verifBookingWithLogin() throws Exception
   {
 	  ob.BookingWithlogin();
-  }
+  } 
   @AfterTest
   public void teardown()
   {

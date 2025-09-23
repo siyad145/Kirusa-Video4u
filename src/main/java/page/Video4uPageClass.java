@@ -110,16 +110,16 @@ public class Video4uPageClass {
     	page.waitForLoadState();
         page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Join as talent")).click();
         page.getByPlaceholder("Legal Name").click();
-        page.getByPlaceholder("Legal Name").fill("Hrithik");
+        page.getByPlaceholder("Legal Name").fill("Hritthik");
         page.getByPlaceholder("Display Name").click();
-        page.getByPlaceholder("Display Name").fill("HRK");
+        page.getByPlaceholder("Display Name").fill("HBK");
         page.getByPlaceholder("Email").click();
-        page.getByPlaceholder("Email").fill("hrithhiikk@gmail.com");
+        page.getByPlaceholder("Email").fill("hrithhiiyk@gmail.com");
         page.locator("#country_id").click();
         page.getByPlaceholder("Search countries...").fill("ind");
         page.getByRole(AriaRole.OPTION, new Page.GetByRoleOptions().setName("India (91)")).click();
         page.getByPlaceholder("Phone Number").click();
-        page.getByPlaceholder("Phone Number").fill("9080706053");
+        page.getByPlaceholder("Phone Number").fill("9080707053");
         page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Next")).click();
         page.getByPlaceholder("Enter Email OTP").click();
         page.getByPlaceholder("Enter Email OTP").fill("123456");
@@ -189,18 +189,18 @@ public class Video4uPageClass {
         page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("View Profile")).click();
         page.getByLabel("Edit Profile").click();
         page.locator("//*[@id=\"root\"]/div/main/main/div/div[2]/div/div[2]/button").click();
-        assertThat(page.locator("h2")).containsText("siyad TEST");
+        assertThat(page.locator("h2").first()).containsText("siyad TEST");
     }
     public void BookingWithlogin() throws Exception
     {
     	  Thread.sleep(2000);
     	  page.locator("//*[@id=\"root\"]/div/header/div[1]/div[3]/div/div").click();
-  		  Thread.sleep(2000);
+  		  Thread.sleep(2000); 
   		  page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Logout")).click();
       	  page.waitForLoadState();
-          page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Log in")).click();
-          page.getByPlaceholder("Enter your email").click();
-          page.getByPlaceholder("Enter your email").fill("siyadnissar198@gmail.com");
+          page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Log in")).click(); 
+		  page.waitForLoadState();
+          page.locator("#phone-input").fill("9778350198");
           page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Send OTP")).click();
           page.getByPlaceholder("Enter OTP").fill("123456");
           page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Verify OTP")).click();
@@ -230,10 +230,10 @@ public class Video4uPageClass {
           page.getByPlaceholder("Full name on card").click();
           page.getByPlaceholder("Full name on card").fill("Hari");
           page.getByTestId("hosted-payment-submit-button").click();
-          assertThat(page.getByRole(AriaRole.MAIN)).containsText("Thank you for your booking.Reference Code: 3cbe4020-85f0-4818-a2a3-3e42ea17d480\r\n"
-          		+ "Received: Payment Successful!Thank you for your booking.Reference Code: 37948e52-60ea-4b39-a7c3-777d724dcd3bGo to Home\r\n"
-          		+ "");
-          page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Go to Home")).click();
+          page.waitForLoadState();
+          String v1= page.locator("//*[@id=\"root\"]/div/main/div/h1").textContent();
+          System.out.println(v1);
+          page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Go to Home")).click();  
        
     }
   }

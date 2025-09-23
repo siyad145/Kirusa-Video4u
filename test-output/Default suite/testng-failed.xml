@@ -6,9 +6,8 @@
       <class name="test.Video4UTestclass">
         <methods>
           <include name="verifEditProfile"/>
-          <include name="VerifyFollow"/>
-          <include name="teardown"/>
           <include name="Verifsetup"/>
+          <include name="teardown"/>
           <include name="verifBookingWithLogin"/>
         </methods>
       </class> <!-- test.Video4UTestclass -->
