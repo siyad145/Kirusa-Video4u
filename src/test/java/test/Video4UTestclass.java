@@ -87,6 +87,21 @@ public class Video4UTestclass extends Video4uBaseClass{
   {
 	  ob.BookingWithlogin();
   } 
+  @Test(priority=13)
+  public void VerfiSubmtReview() throws Exception
+  {
+	  ob.SubmitReview();
+  }
+  @Test(priority=14)
+  public void VerifyURLVeri()
+  {
+	  ob.URLVerific();
+  }
+  @Test(priority=15)
+  public void VerifTittleVerific()
+  {
+	  ob.tittleVerific();
+  }
   @AfterTest
   public void teardown()
   {

@@ -114,12 +114,12 @@ public class Video4uPageClass {
         page.getByPlaceholder("Display Name").click();
         page.getByPlaceholder("Display Name").fill("HBK");
         page.getByPlaceholder("Email").click();
-        page.getByPlaceholder("Email").fill("hrithhiiyk@gmail.com");
+        page.getByPlaceholder("Email").fill("hrithhiiyka@gmail.com");
         page.locator("#country_id").click();
         page.getByPlaceholder("Search countries...").fill("ind");
         page.getByRole(AriaRole.OPTION, new Page.GetByRoleOptions().setName("India (91)")).click();
         page.getByPlaceholder("Phone Number").click();
-        page.getByPlaceholder("Phone Number").fill("9080707053");
+        page.getByPlaceholder("Phone Number").fill("9080707051");
         page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Next")).click();
         page.getByPlaceholder("Enter Email OTP").click();
         page.getByPlaceholder("Enter Email OTP").fill("123456");
@@ -213,7 +213,8 @@ public class Video4uPageClass {
           page.getByPlaceholder("Greeting message").fill("HBD");
           page.getByPlaceholder("Phone Number").click();
           page.getByPlaceholder("Phone Number").fill("9778350198");
-          page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Next")).click();
+          page.locator("//*[@id=\"root\"]/div/main/div/div[4]/div/div/div/div[4]/button").click();
+          page.waitForLoadState();
           page.locator("input[name=\"booking_date\"]").fill("2025-09-30");
           page.getByRole(AriaRole.COMBOBOX).nth(1).selectOption("11");
           page.getByRole(AriaRole.COMBOBOX).nth(1).selectOption("12");
@@ -236,5 +237,43 @@ public class Video4uPageClass {
           page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Go to Home")).click();  
        
     }
-  }
+    public void SubmitReview() throws Exception
+    {
+    	 page.waitForLoadState();
+    	 page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Singer Singer")).click();
+         page.getByRole(AriaRole.IMG, new Page.GetByRoleOptions().setName("Numerica")).click();
+         page.getByPlaceholder("Write your review...").click();
+         page.getByPlaceholder("Write your review...").fill("Good singer");
+         page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Submit Review")).click();
+         Thread.sleep(2000);
+         assertThat(page.getByRole(AriaRole.ALERT)).containsText("Review submitted!×");
+         page.locator("//*[@id=\"root\"]/div/header/div[1]/div[3]/div/div").click();
+         Thread.sleep(2000);
+         page.locator("//*[@id=\"root\"]/div/header/div[1]/div[3]/div/div[2]/button[2]").click();
+         page.waitForLoadState();
+    }
+    public void URLVerific()
+    {
+    	 page.waitForLoadState();
+    	 String URL= page.url();
+         if (URL.equals("https://video4u.net/login")) {
+             System.out.println(" URL verification passed: " + URL);
+         } else {
+             System.out.println(" URL verification failed.");
+         }
+    } 
+    public void tittleVerific()
+    {
+    page.waitForLoadState();
+    String Tittle= page.title();
+    if (Tittle.equals("Video4U"))
+       {
+    	System.out.println("Tittle Verified ");
+       }else
+       {
+    	System.out.println("Tittle not verified");
+       }
+    
+    }
+}
 
